@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioToolkit - DNA Translator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>🧬 BioToolkit</h1>
+
+    <h2>DNA → Protein Translator</h2>
+
+    <p>Paste a DNA sequence below:</p>
+
+    <textarea id="dnaSequence" rows="8" cols="60" placeholder="Example: ATGGCTTTCCGATGA"></textarea>
+
+    <br><br>
+
+    <button onclick="translateDNA()">
+        Translate
+    </button>
+
+    <h2>Protein Sequence</h2>
+
+    <div id="output">
+        Your translated protein will appear here.
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

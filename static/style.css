@@ -1,0 +1,61 @@
+/* Whole page */
+body {
+    background-color: #f4f9fc;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 40px;
+}
+
+/* Main title */
+h1 {
+    color: #002199;
+    font-size: 48px;
+}
+
+/* Subheading */
+h2 {
+    color: #333333;
+}
+/* Paragraph text */
+p {
+    font-size: 18px;
+}
+
+/* DNA input box */
+textarea {
+    width: 600px;
+    height: 180px;
+    font-size: 16px;
+    padding: 10px;
+    border: 2px solid #006699;
+    border-radius: 8px;
+    resize: none;
+}
+
+/* Translate button */
+button {
+    background-color: #006699;
+    color: white;
+    font-size: 18px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #004d73;
+}
+
+/* Output box */
+#output {
+    width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid #006699;
+    border-radius: 8px;
+    font-size: 18px;
+    min-height: 60px;
+}
